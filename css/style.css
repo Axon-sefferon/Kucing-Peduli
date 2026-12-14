@@ -99,6 +99,85 @@ main p {
   margin-bottom: 12px;
 }
 
+.food-image {
+  display: block;
+  width: 260px;
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 16px;
+  border-radius: 8px;
+}
+
+.age-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.age-carousel .age-slide {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.age-carousel .age-slide[hidden] {
+  display: none;
+}
+
+.carousel-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 8px;
+}
+
+.carousel-controls button {
+  border: 0;
+  border-radius: 4px;
+  padding: 4px 10px;
+  background: #ffa9b0;
+  color: #5d4037;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+.carousel-controls button:hover {
+  background: #f48f99;
+}
+
+.carousel-controls button:focus-visible {
+  outline: 2px solid #5d4037;
+  outline-offset: 2px;
+}
+
+.breed-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 8px 0 16px;
+  border-bottom: 1px solid #eee;
+}
+
+.breed-card > div {
+  flex: 1;
+}
+
+.breed-card p {
+  margin-bottom: 4px;
+}
+
+.breed-card img {
+  width: 220px;
+  height: 160px;
+  flex: 0 0 220px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
 main ul {
   margin-left: 20px;
   margin-bottom: 15px;
@@ -117,6 +196,35 @@ main a:hover {
   text-decoration: underline;
 }
 
+.music-toggle {
+  position: fixed;
+  bottom: 16px;
+  left: 16px;
+  z-index: 1100;
+  padding: 8px 12px;
+  border: 0;
+  border-radius: 20px;
+  background: #ffa9b0;
+  color: #5d4037;
+  font-weight: bold;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+}
+
+.music-toggle:hover {
+  background: #f48f99;
+}
+
+.music-toggle:focus-visible {
+  outline: 2px solid #5d4037;
+  outline-offset: 2px;
+}
+
+.music-toggle:disabled {
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
 /* Footer */
 footer {
   text-align: center;
@@ -127,6 +235,23 @@ footer {
 
 /* Responsif sederhana untuk layar kecil */
 @media (max-width: 600px) {
+  .age-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .breed-card {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+
+  .breed-card img {
+    width: 100%;
+    height: auto;
+    max-height: 240px;
+    flex-basis: auto;
+  }
+
   header {
     flex-direction: column;
     align-items: stretch;
